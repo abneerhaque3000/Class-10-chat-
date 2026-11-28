@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme &amp; Color Picker — 10-B Forever</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#B52504',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D93F1E',
+        'light-on-primary-container': '#060606',
+        'light-secondary': '#2958C2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00184A',
+        'light-tertiary': '#0061A4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D2E4FF',
+        'light-on-tertiary-container': '#001D36',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#271814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F0D4CE',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0ED',
+        'light-surface-container': '#FFE9E5',
+        'light-surface-container-high': '#FFE2DC',
+        'light-surface-container-highest': '#F9DCD6',
+        'light-on-surface': '#271814',
+        'light-surface-variant': '#FFDAD3',
+        'light-on-surface-variant': '#5B403B',
+        'light-outline': '#8F7069',
+        'light-outline-variant': '#E3BEB6',
+        'light-inverse-surface': '#3E2C28',
+        'light-inverse-on-surface': '#FFEDE9',
+        'light-inverse-primary': '#FFB4A4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A4',
+        'dark-on-primary': '#630E00',
+        'dark-primary-container': '#D93F1E',
+        'dark-on-primary-container': '#060606',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#002A76',
+        'dark-secondary-container': '#0543AE',
+        'dark-on-secondary-container': '#DBE1FF',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#00497E',
+        'dark-on-tertiary-container': '#D2E4FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E100D',
+        'dark-on-background': '#F9DCD6',
+        'dark-surface': '#1E100D',
+        'dark-surface-dim': '#1E100D',
+        'dark-surface-bright': '#473531',
+        'dark-surface-container-lowest': '#180B08',
+        'dark-surface-container-low': '#271814',
+        'dark-surface-container': '#2B1C18',
+        'dark-surface-container-high': '#372622',
+        'dark-surface-container-highest': '#42312D',
+        'dark-on-surface': '#F9DCD6',
+        'dark-surface-variant': '#5B403B',
+        'dark-on-surface-variant': '#E3BEB6',
+        'dark-outline': '#AA8982',
+        'dark-outline-variant': '#5B403B',
+        'dark-inverse-surface': '#F9DCD6',
+        'dark-inverse-on-surface': '#3E2C28',
+        'dark-inverse-primary': '#B62504',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+        'intro-reveal': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'intro-reveal': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'intro-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .wp-dots {
+      background-image: radial-gradient(rgba(143, 112, 105, 0.22) 1.5px, transparent 1.5px);
+      background-size: 18px 18px;
+    }
+    .wp-grid {
+      background-image: linear-gradient(to right, rgba(143, 112, 105, 0.12) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(143, 112, 105, 0.12) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface dark:bg-dark-surface flex flex-col border-x border-light-outline-variant dark:border-dark-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../squad-hangout/SquadHangout.html" aria-label="Back to chat" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant active:scale-95 transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Theme Studio</h1>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Custom chat colors &amp; wallpapers</span>
+        </div>
+      </div>
+      <span id="theme-saved-pill" class="hidden font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Applied</span>
+    </header>
+
+    <main class="flex-1 flex flex-col px-gutter-lg py-gutter-lg gap-gutter-xl">
+
+      <!-- Live Chat Preview -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Live chat preview</span>
+        <div id="preview-box" class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="self-start max-w-[80%] bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface rounded-md rounded-bl-sm px-gutter-md py-gutter-sm">
+            <p class="font-body text-body-md" data-design-text-token="body-md">Who&#39;s bringing the farewell cake photos?</p>
+          </div>
+          <div id="preview-outgoing" class="self-end max-w-[80%] bg-light-primary text-light-on-primary rounded-md rounded-br-sm px-gutter-md py-gutter-sm shadow-sm">
+            <p class="font-body text-body-md text-balance" data-design-text-token="body-md">Sending them as 2-view snaps right now!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Theme Presets -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Theme Presets</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-theme-preset="coral" class="preset-btn py-gutter-md px-gutter-md rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change">Sunset Coral</button>
+          <button type="button" data-theme-preset="midnight" class="preset-btn py-gutter-md px-gutter-md rounded-lg bg-dark-surface text-dark-on-surface border border-dark-outline-variant font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change">Midnight Ink</button>
+          <button type="button" data-theme-preset="cobalt" class="preset-btn py-gutter-md px-gutter-md rounded-lg bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change">Cobalt Squad</button>
+          <button type="button" data-theme-preset="sky" class="preset-btn py-gutter-md px-gutter-md rounded-lg bg-light-tertiary text-light-on-tertiary font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change">Sky Yearbook</button>
+        </div>
+      </section>
+
+      <!-- Custom Color Picker -->
+      <section class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Custom Bubble Color</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Pick any custom shade for your outgoing chat bubbles.</p>
+          </div>
+          <input id="custom-color-picker" type="color" value="#B52504" aria-label="Pick custom bubble color" class="w-12 h-12 rounded-DEFAULT border border-light-outline-variant cursor-pointer bg-transparent">
+        </div>
+        <button id="apply-custom-color-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-sm rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Apply Custom Color</span>
+        </button>
+      </section>
+
+      <!-- Wallpaper Picker -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Chat Wallpaper</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-wp-preset="clean" class="wp-btn py-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md">Clean</button>
+          <button type="button" data-wp-preset="dots" class="wp-btn py-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md wp-dots">Doodle Dots</button>
+          <button type="button" data-wp-preset="grid" class="wp-btn py-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md wp-grid">Grid</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'class10_farewell_hangout_v2';
+      let state = {};
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = JSON.parse(raw);
+      } catch (e) {}
+
+      const previewBox = document.getElementById('preview-box');
+      const previewOut = document.getElementById('preview-outgoing');
+      const savedPill = document.getElementById('theme-saved-pill');
+      const colorPicker = document.getElementById('custom-color-picker');
+
+      function applyPreview() {
+        if (state.chatTheme === 'midnight') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+        previewBox.classList.remove('wp-dots', 'wp-grid');
+        if (state.chatWallpaper === 'dots') previewBox.classList.add('wp-dots');
+        if (state.chatWallpaper === 'grid') previewBox.classList.add('wp-grid');
+
+        previewOut.style.backgroundColor = '';
+        if (state.chatTheme === 'custom' && state.customBubbleColor) {
+          previewOut.style.backgroundColor = state.customBubbleColor;
+        }
+      }
+
+      function persist() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+        applyPreview();
+        savedPill.classList.remove('hidden');
+        setTimeout(function () { savedPill.classList.add('hidden'); }, 1500);
+      }
+
+      document.querySelectorAll('.preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.chatTheme = btn.getAttribute('data-theme-preset');
+          persist();
+        });
+      });
+
+      document.querySelectorAll('.wp-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.chatWallpaper = btn.getAttribute('data-wp-preset');
+          persist();
+        });
+      });
+
+      document.getElementById('apply-custom-color-btn').addEventListener('click', function () {
+        state.chatTheme = 'custom';
+        state.customBubbleColor = colorPicker.value;
+        persist();
+      });
+
+      if (state.customBubbleColor) colorPicker.value = state.customBubbleColor;
+      applyPreview();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,1719 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10-B Forever — Class 10 Farewell</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#B52504',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D93F1E',
+        'light-on-primary-container': '#060606',
+        'light-secondary': '#2958C2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00184A',
+        'light-tertiary': '#0061A4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D2E4FF',
+        'light-on-tertiary-container': '#001D36',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#271814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F0D4CE',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0ED',
+        'light-surface-container': '#FFE9E5',
+        'light-surface-container-high': '#FFE2DC',
+        'light-surface-container-highest': '#F9DCD6',
+        'light-on-surface': '#271814',
+        'light-surface-variant': '#FFDAD3',
+        'light-on-surface-variant': '#5B403B',
+        'light-outline': '#8F7069',
+        'light-outline-variant': '#E3BEB6',
+        'light-inverse-surface': '#3E2C28',
+        'light-inverse-on-surface': '#FFEDE9',
+        'light-inverse-primary': '#FFB4A4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A4',
+        'dark-on-primary': '#630E00',
+        'dark-primary-container': '#D93F1E',
+        'dark-on-primary-container': '#060606',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#002A76',
+        'dark-secondary-container': '#0543AE',
+        'dark-on-secondary-container': '#DBE1FF',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#00497E',
+        'dark-on-tertiary-container': '#D2E4FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E100D',
+        'dark-on-background': '#F9DCD6',
+        'dark-surface': '#1E100D',
+        'dark-surface-dim': '#1E100D',
+        'dark-surface-bright': '#473531',
+        'dark-surface-container-lowest': '#180B08',
+        'dark-surface-container-low': '#271814',
+        'dark-surface-container': '#2B1C18',
+        'dark-surface-container-high': '#372622',
+        'dark-surface-container-highest': '#42312D',
+        'dark-on-surface': '#F9DCD6',
+        'dark-surface-variant': '#5B403B',
+        'dark-on-surface-variant': '#E3BEB6',
+        'dark-outline': '#AA8982',
+        'dark-outline-variant': '#5B403B',
+        'dark-inverse-surface': '#F9DCD6',
+        'dark-inverse-on-surface': '#3E2C28',
+        'dark-inverse-primary': '#B62504',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+        'intro-reveal': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'intro-reveal': '100ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'intro-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes curtainLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-105%); }
+    }
+    @keyframes curtainRight {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(105%); }
+    }
+    @keyframes popBounce {
+      0% { opacity: 1; transform: scale(0.82) translateY(16px); }
+      65% { opacity: 1; transform: scale(1.06) translateY(-4px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes polaroidLeft {
+      0% { opacity: 1; transform: translate(-24px, 16px) rotate(-14deg) scale(0.9); }
+      100% { opacity: 1; transform: translate(0, 0) rotate(-7deg) scale(1); }
+    }
+    @keyframes polaroidRight {
+      0% { opacity: 1; transform: translate(24px, 16px) rotate(14deg) scale(0.9); }
+      100% { opacity: 1; transform: translate(0, 0) rotate(6deg) scale(1); }
+    }
+    @keyframes confettiDrop {
+      0% { opacity: 0; transform: translateY(-30px) rotate(0deg) scale(0.6); }
+      25% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(220px) rotate(320deg) scale(1); }
+    }
+
+    .anim-curtain-left {
+      animation: curtainLeft 650ms cubic-bezier(0.16, 1, 0.3, 1) 1.75s forwards;
+    }
+    .anim-curtain-right {
+      animation: curtainRight 650ms cubic-bezier(0.16, 1, 0.3, 1) 1.75s forwards;
+    }
+    .anim-pop-1 {
+      animation: popBounce 600ms cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+    }
+    .anim-pop-2 {
+      animation: popBounce 600ms cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+    }
+    .anim-polaroid-left {
+      animation: polaroidLeft 650ms cubic-bezier(0.16, 1, 0.3, 1) 0.45s both;
+    }
+    .anim-polaroid-right {
+      animation: polaroidRight 650ms cubic-bezier(0.16, 1, 0.3, 1) 0.55s both;
+    }
+    .anim-confetti {
+      animation: confettiDrop 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim-curtain-left, .anim-curtain-right, .anim-pop-1, .anim-pop-2,
+      .anim-polaroid-left, .anim-polaroid-right, .anim-confetti {
+        animation: none !important;
+      }
+    }
+
+    .wp-dots {
+      background-image: radial-gradient(rgba(143, 112, 105, 0.22) 1.5px, transparent 1.5px);
+      background-size: 18px 18px;
+    }
+    .wp-grid {
+      background-image: linear-gradient(to right, rgba(143, 112, 105, 0.12) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(143, 112, 105, 0.12) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+
+  <!-- Mobile App Shell -->
+  <div id="app-shell" class="min-h-[884px] max-w-md mx-auto bg-light-surface dark:bg-dark-surface flex flex-col relative overflow-x-hidden border-x border-light-outline-variant dark:border-dark-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- CRAZY OPENING ANIMATION OVERLAY -->
+    <div id="intro-overlay" class="fixed inset-0 z-50 max-w-md mx-auto bg-light-primary flex flex-col items-center justify-center overflow-hidden pointer-events-auto">
+      <!-- Split Curtains -->
+      <div class="anim-curtain-left absolute inset-y-0 left-0 w-1/2 bg-light-primary z-0"></div>
+      <div class="anim-curtain-right absolute inset-y-0 right-0 w-1/2 bg-light-primary z-0"></div>
+
+      <!-- Confetti Layer -->
+      <div class="absolute inset-0 pointer-events-none z-10 overflow-hidden" aria-hidden="true">
+        <div class="anim-confetti absolute top-12 left-8 w-3 h-3 rounded-sm bg-light-secondary-container"></div>
+        <div class="anim-confetti absolute top-16 right-12 w-4 h-2 rounded-full bg-light-surface-container-lowest"></div>
+        <div class="anim-confetti absolute top-24 left-1/3 w-3 h-3 rounded-full bg-light-tertiary-container"></div>
+        <div class="anim-confetti absolute top-10 right-1/3 w-2 h-4 rounded-sm bg-light-surface-variant"></div>
+        <div class="anim-confetti absolute top-20 left-2/3 w-3 h-3 rounded-sm bg-light-secondary-container"></div>
+      </div>
+
+      <!-- Center Kinetic Stage -->
+      <div class="relative z-20 flex flex-col items-center text-center px-gutter-xl gap-gutter-lg">
+        <div class="flex items-center justify-center gap-gutter-md">
+          <div class="anim-polaroid-left w-28 bg-light-surface-container-lowest p-gutter-xs rounded-md shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk" alt="Squad group photo" class="w-full h-20 object-cover rounded-sm">
+          </div>
+          <div class="anim-polaroid-right w-28 bg-light-surface-container-lowest p-gutter-xs rounded-md shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkK0rOCKjuDfvDC6jlfIBxOFJ2_c8gumBM90-nOul7tFAHHkRvRdvG4SZ3GK9Dz8FkHqRSiYzdeIqAH52H41De3uMKsDE70H1y2y1sVrdE5lA-8RSpRPjT3rLthgk0nXR5dIhYS73sqYBWgMWBWcVvlHROLw0egvZ2_IdiAD1hPbkkkbLAtXe_5O3DriqQnnu2mC7gxpqI3XIEz5QNNIAqjyHirvepyoSVPisvbEQNnXZEMv36Wo_oYU5VcAQ" alt="Farewell celebration table" class="w-full h-20 object-cover rounded-sm">
+          </div>
+        </div>
+
+        <div class="anim-pop-1 flex flex-col items-center gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs rounded-full" data-design-text-token="label-sm">Class 10 Farewell</span>
+          <h1 id="intro-site-title" class="font-display text-display-lg-mobile text-light-on-primary text-balance" data-design-text-token="display-lg-mobile">10-B Forever</h1>
+        </div>
+
+        <p class="anim-pop-2 font-body text-body-md text-light-on-primary max-w-xs text-pretty" data-design-text-token="body-md">
+          Every chat, photo, video, poll, and inside joke saved in one place.
+        </p>
+
+        <button id="skip-intro-btn" type="button" class="anim-pop-2 mt-gutter-sm inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-primary px-gutter-lg py-gutter-sm rounded-full shadow-sm active:scale-95 transition-transform duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Enter Hangout</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SQUAD PASSCODE GATE (shown if locked) -->
+    <section id="passcode-gate" class="hidden flex-1 flex flex-col justify-center px-gutter-xl py-section gap-gutter-xl bg-light-surface">
+      <div class="flex flex-col items-center text-center gap-gutter-md">
+        <div class="w-16 h-16 rounded-xl bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true">celebration</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="gate-site-title" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">10-B Forever</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Pick your name and enter the squad passcode to unlock our farewell hangout.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Friend Identity Picker -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Who is joining?</span>
+          <div id="friend-chips" class="flex flex-wrap gap-gutter-sm">
+            <button type="button" data-friend="Aarav" class="friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">Aarav</button>
+            <button type="button" data-friend="Diya" class="friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Diya</button>
+            <button type="button" data-friend="Rohan" class="friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Rohan</button>
+            <button type="button" data-friend="Meera" class="friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Meera</button>
+          </div>
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs mt-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Or type your name</span>
+            <input id="custom-name-input" type="text" placeholder="Your nickname" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+          </label>
+        </div>
+
+        <!-- Passcode Input -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Squad passcode</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3">lock</span>
+            <input id="passcode-input" type="text" inputmode="numeric" value="2026" placeholder="Enter 2026" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT pl-10 pr-gutter-md py-gutter-sm font-label text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+          </div>
+          <span id="passcode-hint" class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Hint: our passing year (2026)</span>
+        </label>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="unlock-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-full shadow-sm hover:bg-light-primary-container hover:text-light-on-primary-container active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Unlock Squad Chat</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- MAIN HANGOUT SHELL -->
+    <div id="hangout-main" class="hidden flex-1 flex flex-col min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+      <!-- Sticky Top Header -->
+      <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-10 h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <h2 id="header-site-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="headline-md">10-B Forever</h2>
+                <!-- COMPONENT: button-icon -->
+                <button id="open-rename-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Rename website" class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change shrink-0">
+                  <span class="material-symbols-outlined text-label-lg">edit</span>
+                </button>
+              </div>
+              <span id="header-status" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">Aarav • 4 online</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button id="open-live-btn" type="button" aria-label="Open live hangout" class="inline-flex items-center gap-1 px-gutter-sm h-9 rounded-full bg-light-primary text-light-on-primary active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">sensors</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Live</span>
+            </button>
+            <button id="open-theme-btn" type="button" aria-label="Change chat theme" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md">palette</span>
+            </button>
+            <button id="replay-intro-btn" type="button" aria-label="Replay opening animation" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md">auto_awesome</span>
+            </button>
+            <button id="lock-gate-btn" type="button" aria-label="Switch friend or lock" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md">lock_open</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- COMPONENT: tabs-with-icon -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+          <div role="tablist" aria-label="Hangout sections" class="grid grid-cols-3 gap-gutter-xs bg-light-surface-container dark:bg-dark-surface-container p-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant">
+            <button role="tab" id="tab-chat" data-tab="chat" aria-selected="true" aria-controls="panel-chat" tabindex="0" class="tab-btn flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Chat</span>
+            </button>
+            <button role="tab" id="tab-memories" data-tab="memories" aria-selected="false" aria-controls="panel-memories" tabindex="-1" class="tab-btn flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Memories</span>
+            </button>
+            <button role="tab" id="tab-polls" data-tab="polls" aria-selected="false" aria-controls="panel-polls" tabindex="-1" class="tab-btn flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">poll</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Polls</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Panels -->
+      <main id="main-scroll-area" class="flex-1 flex flex-col px-gutter-lg py-gutter-lg pb-24">
+
+        <!-- PANEL 1: GROUP CHAT -->
+        <section role="tabpanel" id="panel-chat" aria-labelledby="tab-chat" class="flex-1 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-center">
+            <span class="font-label text-label-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant px-gutter-md py-gutter-xs rounded-full" data-design-text-token="label-sm">Farewell Day • End-to-end saved locally</span>
+          </div>
+
+          <div id="chat-feed" class="flex flex-col gap-gutter-md">
+            <!-- Messages rendered by JS from persistent state -->
+          </div>
+        </section>
+
+        <!-- PANEL 2: MEMORIES (Photos & Videos) -->
+        <section role="tabpanel" id="panel-memories" aria-labelledby="tab-memories" class="hidden flex-1 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Farewell Vault</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Photos and video clips from Class 10</p>
+            </div>
+            <!-- COMPONENT: button-with-icon -->
+            <button id="open-memory-modal-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-full shadow-sm hover:bg-light-primary-container hover:text-light-on-primary-container active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Drop Memory</span>
+            </button>
+          </div>
+
+          <div id="memories-grid" class="grid grid-cols-1 gap-gutter-lg">
+            <!-- Memory cards rendered by JS -->
+          </div>
+        </section>
+
+        <!-- PANEL 3: POLLS & LINKS -->
+        <section role="tabpanel" id="panel-polls" aria-labelledby="tab-polls" class="hidden flex-1 flex flex-col gap-gutter-xl">
+          <!-- Polls Section -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Squad Polls</h2>
+              <button id="open-poll-modal-btn" type="button" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-lg">New Poll</span>
+              </button>
+            </div>
+            <div id="polls-list" class="flex flex-col gap-gutter-md">
+              <!-- Polls rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Pinned Links Section -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pinned Links</h2>
+              <button id="open-link-modal-btn" type="button" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-high text-light-on-surface px-gutter-md py-gutter-xs rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_link</span>
+                <span data-design-text-token="label-lg">Pin Link</span>
+              </button>
+            </div>
+            <div id="links-list" class="flex flex-col gap-gutter-sm">
+              <!-- Links rendered by JS -->
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Sticky Bottom Chat Composer (visible on Chat tab) -->
+      <footer id="chat-composer" class="sticky bottom-0 z-30 bg-light-surface dark:bg-dark-surface border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-sm flex flex-col gap-gutter-sm">
+        <!-- Reply Preview Bar -->
+        <div id="reply-preview-bar" class="hidden flex items-center justify-between gap-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-l-4 border-light-primary dark:border-dark-primary rounded-sm px-gutter-md py-gutter-xs">
+          <div class="flex flex-col min-w-0">
+            <span id="reply-preview-sender" class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Replying to Diya</span>
+            <span id="reply-preview-text" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="label-sm">Message text...</span>
+          </div>
+          <button id="cancel-reply-btn" type="button" aria-label="Cancel reply" class="w-6 h-6 rounded-full flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+
+        <!-- Media Sharing Drawer (Voice, Live, Camera & Attachments + View Limit) -->
+        <div id="attach-tray" class="hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-md shadow-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Share Media &amp; Live</span>
+            <div class="flex items-center gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Views:</span>
+              <button type="button" data-views="0" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">All</button>
+              <button type="button" data-views="1" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">1x</button>
+              <button type="button" data-views="2" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">2x</button>
+              <button type="button" data-views="3" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">3x</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-xs">
+            <button type="button" data-attach="voice" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center"><span class="material-symbols-outlined text-title-md">mic</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Voice</span>
+            </button>
+            <button type="button" data-attach="live" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-title-md">sensors</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Live</span>
+            </button>
+            <button type="button" data-attach="camera" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-tertiary text-light-on-tertiary flex items-center justify-center"><span class="material-symbols-outlined text-title-md">photo_camera</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Camera</span>
+            </button>
+            <button type="button" data-attach="photo" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-title-md">photo_library</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Photo</span>
+            </button>
+            <button type="button" data-attach="video" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-title-md">videocam</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Video</span>
+            </button>
+            <button type="button" data-attach="document" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center"><span class="material-symbols-outlined text-title-md">description</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">File</span>
+            </button>
+            <button type="button" data-attach="location" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-surface-container-highest text-light-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-title-md">location_on</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Pin</span>
+            </button>
+            <button type="button" data-attach="poll" class="attach-opt flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+              <span class="w-10 h-10 rounded-full bg-light-surface-container-highest text-light-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-title-md">poll</span></span>
+              <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Poll</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Normal Composer Form -->
+        <form id="chat-form" class="flex items-center gap-gutter-xs">
+          <button id="toggle-attach-btn" type="button" aria-label="Open attachments" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant active:scale-95 transition-transform duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md">attach_file</span>
+          </button>
+          <input id="chat-input" type="text" placeholder="Message 10-B squad..." class="flex-1 min-w-0 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-full px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+          <button id="open-camera-btn" type="button" aria-label="Take camera snap" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant active:scale-95 transition-transform duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md">photo_camera</span>
+          </button>
+          <button id="start-voice-btn" type="button" aria-label="Record voice message" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary shadow-sm active:scale-95 transition-transform duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md">mic</span>
+          </button>
+          <button id="send-msg-btn" type="submit" aria-label="Send message" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm active:scale-95 transition-transform duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md">send</span>
+          </button>
+        </form>
+
+        <!-- Voice Recording Bar -->
+        <div id="voice-record-bar" class="hidden flex items-center justify-between gap-gutter-sm bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container rounded-full px-gutter-md py-gutter-xs">
+          <button id="cancel-voice-btn" type="button" aria-label="Cancel voice note" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-error">
+            <span class="material-symbols-outlined text-title-md">delete</span>
+          </button>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md animate-pulse">graphic_eq</span>
+            <span id="voice-timer" class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">Recording 0:00</span>
+          </div>
+          <button id="send-voice-btn" type="button" aria-label="Send voice note" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-md">send</span>
+          </button>
+        </div>
+      </footer>
+
+    </div>
+
+    <!-- MODAL: RENAME WEBSITE -->
+    <div id="rename-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Rename Website</h3>
+          <button id="close-rename-btn" type="button" aria-label="Close rename modal" class="w-8 h-8 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">New hangout name</span>
+          <input id="rename-input" type="text" placeholder="e.g. 10-B Legends" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        </label>
+        <button id="save-rename-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Save Website Name</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: ADD MEMORY -->
+    <div id="memory-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Drop a Farewell Memory</h3>
+          <button id="close-memory-btn" type="button" aria-label="Close memory modal" class="w-8 h-8 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Memory title</span>
+          <input id="memory-title-input" type="text" placeholder="e.g. Backbenchers Selfie" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Caption</span>
+          <input id="memory-caption-input" type="text" placeholder="What happened in this moment?" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        </label>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Type</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" data-mem-type="photo" class="mem-type-btn py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg">Photo</button>
+            <button type="button" data-mem-type="video" class="mem-type-btn py-gutter-sm rounded-DEFAULT bg-light-surface-container text-light-on-surface font-label text-label-lg">Video Clip</button>
+          </div>
+        </div>
+        <button id="save-memory-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Post to Vault</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: ADD POLL -->
+    <div id="poll-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Create Squad Poll</h3>
+          <button id="close-poll-btn" type="button" aria-label="Close poll modal" class="w-8 h-8 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <input id="poll-question-input" type="text" placeholder="Ask the squad..." class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <input id="poll-opt1-input" type="text" placeholder="Option 1" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <input id="poll-opt2-input" type="text" placeholder="Option 2" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <button id="save-poll-btn" type="button" class="w-full bg-light-secondary text-light-on-secondary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Post Poll</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: ADD LINK -->
+    <div id="link-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pin a Squad Link</h3>
+          <button id="close-link-btn" type="button" aria-label="Close link modal" class="w-8 h-8 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <input id="link-title-input" type="text" placeholder="Title (e.g. Farewell Aftermovie)" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <input id="link-url-input" type="url" placeholder="https://..." class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <button id="save-link-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Pin Link</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: CHAT THEME & WALLPAPER -->
+    <div id="theme-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Chat Theme &amp; Wallpaper</h3>
+          <button id="close-theme-btn" type="button" aria-label="Close theme modal" class="w-8 h-8 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Color theme</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" data-theme-preset="coral" class="theme-preset-btn py-gutter-sm px-gutter-md rounded-DEFAULT border border-light-outline-variant bg-light-primary text-light-on-primary font-label text-label-lg">Sunset Coral</button>
+            <button type="button" data-theme-preset="midnight" class="theme-preset-btn py-gutter-sm px-gutter-md rounded-DEFAULT border border-light-outline-variant bg-dark-surface text-dark-on-surface font-label text-label-lg">Midnight Ink</button>
+            <button type="button" data-theme-preset="cobalt" class="theme-preset-btn py-gutter-sm px-gutter-md rounded-DEFAULT border border-light-outline-variant bg-light-secondary text-light-on-secondary font-label text-label-lg">Cobalt Squad</button>
+            <button type="button" data-theme-preset="sky" class="theme-preset-btn py-gutter-sm px-gutter-md rounded-DEFAULT border border-light-outline-variant bg-light-tertiary text-light-on-tertiary font-label text-label-lg">Sky Yearbook</button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Chat wallpaper</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-wp-preset="clean" class="wp-preset-btn py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md">Clean</button>
+            <button type="button" data-wp-preset="dots" class="wp-preset-btn py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md">Doodle Dots</button>
+            <button type="button" data-wp-preset="grid" class="wp-preset-btn py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md">Grid</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: LIVE HANGOUT -->
+    <div id="live-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary">sensors</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">10-B Live Room</h3>
+          </div>
+          <button id="close-live-btn" type="button" aria-label="Close live room" class="w-8 h-8 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="bg-light-surface-container-low dark:bg-dark-surface-container-high rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs">
+            <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">D</span>
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Diya (Speaking)</span>
+          </div>
+          <div class="bg-light-surface-container-low dark:bg-dark-surface-container-high rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs">
+            <span class="w-12 h-12 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center font-headline text-title-md">R</span>
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Rohan (Listening)</span>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-gutter-md">
+          <button id="toggle-live-mic-btn" type="button" class="inline-flex items-center gap-1 px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md">mic</span>
+            <span data-design-text-token="label-md">Mic On</span>
+          </button>
+          <button id="toggle-live-cam-btn" type="button" class="inline-flex items-center gap-1 px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md">videocam</span>
+            <span data-design-text-token="label-md">Cam Off</span>
+          </button>
+        </div>
+        <button id="join-leave-live-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Join Live &amp; Notify Chat</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: CAMERA SNAP -->
+    <div id="camera-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Camera Snap</h3>
+          <button id="close-camera-btn" type="button" aria-label="Close camera modal" class="w-8 h-8 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <img id="camera-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk" alt="Camera snap preview" class="w-full h-44 object-cover rounded-lg border border-light-outline-variant">
+        <div class="grid grid-cols-3 gap-gutter-xs">
+          <button type="button" data-snap="../../images/farewell_squad_group.jpg" class="snap-pick-btn py-gutter-xs rounded-DEFAULT bg-light-surface-container text-light-on-surface font-label text-label-sm">Squad Shot</button>
+          <button type="button" data-snap="../../images/farewell_cake_table.jpg" class="snap-pick-btn py-gutter-xs rounded-DEFAULT bg-light-surface-container text-light-on-surface font-label text-label-sm">Cake Table</button>
+          <button type="button" data-snap="../../images/farewell_sunset_courtyard.jpg" class="snap-pick-btn py-gutter-xs rounded-DEFAULT bg-light-surface-container text-light-on-surface font-label text-label-sm">Courtyard</button>
+        </div>
+        <input id="camera-caption-input" type="text" placeholder="Add a snap caption..." class="w-full bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">View limit</span>
+          <div class="flex items-center gap-1">
+            <button type="button" data-views="0" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">All</button>
+            <button type="button" data-views="1" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">1x</button>
+            <button type="button" data-views="2" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">2x</button>
+            <button type="button" data-views="3" class="view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">3x</button>
+          </div>
+        </div>
+        <button id="send-snap-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Send Snap to Chat</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: EDIT MESSAGE -->
+    <div id="edit-msg-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-scrim/40 flex items-center justify-center p-gutter-lg">
+      <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-xl shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Edit Message</h3>
+          <button id="close-edit-msg-btn" type="button" aria-label="Close edit message modal" class="w-8 h-8 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <input id="edit-msg-input" type="text" placeholder="Fix your message..." class="w-full bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-2 focus:ring-light-primary focus-visible:ring-2 focus-visible:ring-light-primary outline-none">
+        <button id="save-edit-msg-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-gutter-md rounded-full font-label text-label-lg active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Save Edited Message</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL: EPHEMERAL 1x/2x/3x MEDIA VIEWER -->
+    <div id="ephemeral-viewer-modal" class="hidden fixed inset-0 z-50 max-w-md mx-auto bg-light-inverse-surface flex flex-col justify-between p-gutter-xl">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span id="ephemeral-sender" class="font-title text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Rohan</span>
+          <span id="ephemeral-views-badge" class="font-label text-label-sm text-light-inverse-primary tabular-nums" data-design-text-token="label-sm">1 view remaining</span>
+        </div>
+        <button id="close-ephemeral-btn" type="button" aria-label="Close media viewer" class="w-10 h-10 rounded-full bg-light-surface-container-lowest/20 text-light-inverse-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <div class="flex-1 flex flex-col items-center justify-center gap-gutter-md my-gutter-lg">
+        <img id="ephemeral-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk" alt="Timed media" class="w-full max-h-96 object-cover rounded-xl shadow-lg">
+        <p id="ephemeral-caption" class="font-body text-body-lg text-light-inverse-on-surface text-center" data-design-text-token="body-lg"></p>
+      </div>
+      <span class="font-label text-label-sm text-center text-light-inverse-on-surface/80" data-design-text-token="label-sm">View count updates automatically when opened</span>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="a3accf45e05dd40a===../../images/farewell_squad_group.jpg|||a3accf45e05dd40a===../../images/farewell_squad_group.jpg|||90345b61268e3e78===../../images/farewell_cake_table.jpg|||184aced1215c49ed===../../images/farewell_sunset_courtyard.jpg|||a3accf45e05dd40a===../../images/farewell_squad_group.jpg|||184aced1215c49ed===../../images/farewell_sunset_courtyard.jpg|||90345b61268e3e78===../../images/farewell_cake_table.jpg|||90345b61268e3e78===../../images/farewell_cake_table.jpg|||184aced1215c49ed===../../images/farewell_sunset_courtyard.jpg">
+    (function () {
+      const STORAGE_KEY = 'class10_farewell_hangout_v2';
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      const defaultState = {
+        siteName: '10-B Forever',
+        unlocked: true,
+        currentUser: 'Aarav',
+        activeTab: 'chat',
+        chatTheme: 'coral',
+        chatWallpaper: 'clean',
+        liveActive: false,
+        messages: [
+          {
+            id: 'm1',
+            sender: 'Diya',
+            text: 'Still not over how loud we cheered when the farewell cake came out!',
+            time: '6:14 PM',
+            reactions: { '🔥': 4, '🥹': 3 }
+          },
+          {
+            id: 'm2',
+            sender: 'Rohan',
+            text: 'Uploaded the courtyard sunset clip and the group shot to Memories. Go check it out!',
+            time: '6:18 PM',
+            attachment: { type: 'photo', src: 'https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk', label: 'Auditorium Exit Shot' },
+            reactions: { '❤️': 5 }
+          },
+          {
+            id: 'm3',
+            sender: 'Meera',
+            text: 'Listen to the auditorium crowd roar right after the last song!',
+            time: '6:21 PM',
+            voice: { duration: '0:08' },
+            reactions: { '🙌': 3 }
+          },
+          {
+            id: 'm4',
+            sender: 'Aarav',
+            text: 'Best class 10 farewell ever. Try the theme palette, voice notes, camera snap, or live room!',
+            time: '6:25 PM',
+            replyTo: { sender: 'Diya', text: 'Still not over how loud we cheered...' },
+            reactions: { '💯': 6 }
+          }
+        ],
+        memories: [
+          {
+            id: 'mem1',
+            title: 'Last Bell at the Courtyard',
+            caption: 'Five minutes after the confetti cannon went off.',
+            author: 'Rohan',
+            date: 'Nov 24',
+            type: 'photo',
+            src: 'https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk',
+            likes: 14,
+            liked: false
+          },
+          {
+            id: 'mem2',
+            title: 'Farewell Cake & Fairy Lights',
+            caption: 'Full 0:42 reel of us cutting the Class 10 cake.',
+            author: 'Diya',
+            date: 'Nov 24',
+            type: 'video',
+            src: 'https://lh3.googleusercontent.com/aida/ALJJyrAkK0rOCKjuDfvDC6jlfIBxOFJ2_c8gumBM90-nOul7tFAHHkRvRdvG4SZ3GK9Dz8FkHqRSiYzdeIqAH52H41De3uMKsDE70H1y2y1sVrdE5lA-8RSpRPjT3rLthgk0nXR5dIhYS73sqYBWgMWBWcVvlHROLw0egvZ2_IdiAD1hPbkkkbLAtXe_5O3DriqQnnu2mC7gxpqI3XIEz5QNNIAqjyHirvepyoSVPisvbEQNnXZEMv36Wo_oYU5VcAQ',
+            likes: 19,
+            liked: true
+          },
+          {
+            id: 'mem3',
+            title: 'Golden Hour Yearbook Signing',
+            caption: 'Empty benches, signed shirts, and sunset.',
+            author: 'Meera',
+            date: 'Nov 25',
+            type: 'photo',
+            src: 'https://lh3.googleusercontent.com/aida/ALJJyrAMcrGrsv0HfZpEb0wMzdmHRxYyNjArcnw4fruwKKomcKIsQgPDRTriM4gXDBzfz-qZRBJM8-_WaguyhGrDXAQWiJ8uiZ_qME_-6DtJ6hWWMow4OQgafukwX67-3MsoaALJC0FdWCXfInAwgVRsHAxKJyfRl_Xp6-1zd6sbjJQKRmJQ3vxrz3INFJ-qbaPZoLLbmipZQRxxKXN8FjmUHs02SSaWTrw5slD5WHr7mGJndH1tmV78ZLuKK6vD_hzX5X0E828',
+            likes: 11,
+            liked: false
+          }
+        ],
+        polls: [
+          {
+            id: 'p1',
+            question: 'Where is our post-farewell reunion?',
+            options: [
+              { id: 'o1', label: 'Pizza & Arcade Night', votes: 6 },
+              { id: 'o2', label: 'Lakeside Sunset Picnic', votes: 4 },
+              { id: 'o3', label: 'Bowling + Ice Cream', votes: 2 }
+            ],
+            userVote: 'o1'
+          }
+        ],
+        links: [
+          { id: 'l1', title: '10-B Farewell Spotify Playlist', domain: 'open.spotify.com', url: 'https://open.spotify.com' },
+          { id: 'l2', title: 'Full Farewell Drive Folder (140+ Photos)', domain: 'drive.google.com', url: 'https://drive.google.com' }
+        ]
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return JSON.parse(JSON.stringify(defaultState));
+          const parsed = JSON.parse(raw);
+          return Object.assign({}, defaultState, parsed);
+        } catch (e) {
+          return JSON.parse(JSON.stringify(defaultState));
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      let state = loadState();
+      let selectedMemoryType = 'photo';
+      let replyDraft = null;
+      let selectedViewLimit = 0;
+      let editingMessageId = null;
+      let selectedSnapSrc = 'https://lh3.googleusercontent.com/aida/ALJJyrB9fO4w8vZB4yLgrW8LKlITc2DtQbZCARAFTd-asBnb0IRo1olCqoWQ2yICMk9McdF57qCs16JtiCZdSz5jxoYLBqJeMQdi9VsDEkd3qKy14Kcfqrj4jiGFitq142OnIIyIohx741BiNQPimgVjvO1pa3vWnl2bwwaOZrvv1ZZbTnOZVo3FVjEw0V0eYdtxRrkNg7ogdnyANILSkQffyPLyEzmcVNYjWfgM9ofBGLVDRluvNSrPsCR75vjuYAAk';
+      let voiceSeconds = 0;
+      let voiceInterval = null;
+      let liveMicOn = true;
+      let liveCamOn = false;
+
+      const introOverlay = document.getElementById('intro-overlay');
+      const skipIntroBtn = document.getElementById('skip-intro-btn');
+      const passcodeGate = document.getElementById('passcode-gate');
+      const hangoutMain = document.getElementById('hangout-main');
+      const introSiteTitle = document.getElementById('intro-site-title');
+      const gateSiteTitle = document.getElementById('gate-site-title');
+      const headerSiteTitle = document.getElementById('header-site-title');
+      const headerStatus = document.getElementById('header-status');
+      const mainScrollArea = document.getElementById('main-scroll-area');
+
+      function applyThemeAndWallpaper() {
+        if (state.chatTheme === 'midnight') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+        mainScrollArea.classList.remove('wp-dots', 'wp-grid');
+        if (state.chatWallpaper === 'dots') mainScrollArea.classList.add('wp-dots');
+        if (state.chatWallpaper === 'grid') mainScrollArea.classList.add('wp-grid');
+      }
+
+      function getOutgoingBubbleClasses() {
+        if (state.chatTheme === 'cobalt') {
+          return 'bg-light-secondary text-light-on-secondary';
+        }
+        if (state.chatTheme === 'sky') {
+          return 'bg-light-tertiary text-light-on-tertiary';
+        }
+        if (state.chatTheme === 'midnight') {
+          return 'bg-dark-primary text-dark-on-primary';
+        }
+        return 'bg-light-primary text-light-on-primary';
+      }
+
+      function syncTitles() {
+        document.title = state.siteName + ' — Class 10 Farewell';
+        introSiteTitle.textContent = state.siteName;
+        gateSiteTitle.textContent = state.siteName;
+        headerSiteTitle.textContent = state.siteName;
+        headerStatus.textContent = state.currentUser + ' • 4 online' + (state.liveActive ? ' • Live' : '');
+      }
+
+      function syncFriendChips() {
+        document.querySelectorAll('.friend-chip').forEach(function (b) {
+          const isCurrent = b.getAttribute('data-friend') === state.currentUser;
+          b.className = isCurrent
+            ? 'friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change'
+            : 'friend-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change';
+        });
+      }
+
+      function hideIntro() {
+        introOverlay.classList.add('hidden');
+        if (state.unlocked) {
+          passcodeGate.classList.add('hidden');
+          hangoutMain.classList.remove('hidden');
+        } else {
+          hangoutMain.classList.add('hidden');
+          passcodeGate.classList.remove('hidden');
+          syncFriendChips();
+        }
+      }
+
+      function playIntro() {
+        hangoutMain.classList.add('hidden');
+        passcodeGate.classList.add('hidden');
+        introOverlay.classList.remove('hidden');
+        const clones = introOverlay.querySelectorAll('.anim-curtain-left, .anim-curtain-right, .anim-pop-1, .anim-pop-2, .anim-polaroid-left, .anim-polaroid-right, .anim-confetti');
+        clones.forEach(function (el) {
+          el.style.animation = 'none';
+          void el.offsetWidth;
+          el.style.animation = '';
+        });
+        clearTimeout(window.__introTimer);
+        window.__introTimer = setTimeout(hideIntro, 2400);
+      }
+
+      skipIntroBtn.addEventListener('click', function () {
+        clearTimeout(window.__introTimer);
+        hideIntro();
+      });
+
+      document.getElementById('replay-intro-btn').addEventListener('click', function () {
+        playIntro();
+      });
+
+      document.getElementById('lock-gate-btn').addEventListener('click', function () {
+        state.unlocked = false;
+        saveState();
+        hangoutMain.classList.add('hidden');
+        passcodeGate.classList.remove('hidden');
+        syncFriendChips();
+      });
+
+      // Friend chips in passcode gate
+      document.querySelectorAll('.friend-chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.currentUser = btn.getAttribute('data-friend');
+          document.getElementById('custom-name-input').value = '';
+          syncFriendChips();
+        });
+      });
+
+      function attemptUnlock() {
+        const customName = document.getElementById('custom-name-input').value.trim();
+        const code = document.getElementById('passcode-input').value.trim();
+        if (customName) state.currentUser = customName;
+        if (code === '2026' || code.length >= 4) {
+          state.unlocked = true;
+          saveState();
+          syncTitles();
+          passcodeGate.classList.add('hidden');
+          hangoutMain.classList.remove('hidden');
+        } else {
+          document.getElementById('passcode-hint').textContent = 'Use squad code 2026 to enter!';
+          document.getElementById('passcode-hint').classList.add('text-light-error');
+        }
+      }
+
+      document.getElementById('unlock-btn').addEventListener('click', attemptUnlock);
+      document.getElementById('passcode-input').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') attemptUnlock();
+      });
+
+      // Tabs
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        saveState();
+        document.querySelectorAll('.tab-btn').forEach(function (btn) {
+          const isTarget = btn.getAttribute('data-tab') === tabName;
+          btn.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+          btn.setAttribute('tabindex', isTarget ? '0' : '-1');
+          btn.className = isTarget
+            ? 'tab-btn flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm transition-colors duration-state-change'
+            : 'tab-btn flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-sm rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change';
+        });
+
+        ['chat', 'memories', 'polls'].forEach(function (id) {
+          const panel = document.getElementById('panel-' + id);
+          if (id === tabName) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+
+        const composer = document.getElementById('chat-composer');
+        if (tabName === 'chat') {
+          composer.classList.remove('hidden');
+        } else {
+          composer.classList.add('hidden');
+        }
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      function pushMessage(payload) {
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+        const msg = Object.assign({
+          id: 'm' + Date.now(),
+          sender: state.currentUser,
+          time: timeStr,
+          reactions: {}
+        }, payload);
+        if (replyDraft) {
+          msg.replyTo = replyDraft;
+          replyDraft = null;
+          document.getElementById('reply-preview-bar').classList.add('hidden');
+        }
+        state.messages.push(msg);
+        saveState();
+        renderChat(true);
+      }
+
+      // Render Chat
+      function renderChat(scrollToBottom) {
+        const feed = document.getElementById('chat-feed');
+        feed.innerHTML = '';
+        state.messages.forEach(function (msg) {
+          if (msg.system) {
+            const sysDiv = document.createElement('div');
+            sysDiv.className = 'flex items-center justify-center';
+            sysDiv.innerHTML = '<span class="font-label text-label-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container px-gutter-md py-gutter-xs rounded-full" data-design-text-token="label-sm">' + escapeHtml(msg.text) + '</span>';
+            feed.appendChild(sysDiv);
+            return;
+          }
+
+          const isMe = msg.sender === state.currentUser;
+          const wrapper = document.createElement('div');
+          wrapper.className = 'flex flex-col gap-gutter-xs ' + (isMe ? 'items-end' : 'items-start');
+
+          const meta = document.createElement('div');
+          meta.className = 'flex items-center gap-gutter-xs px-gutter-xs';
+          meta.innerHTML = '<span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">' + escapeHtml(msg.sender) + '</span>' +
+            '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">' + escapeHtml(msg.time) + (msg.edited ? ' • edited' : '') + '</span>' +
+            (isMe ? '<span class="material-symbols-outlined text-label-md text-light-secondary dark:text-dark-secondary" aria-label="Read">done_all</span>' : '');
+
+          const bubble = document.createElement('div');
+          bubble.className = isMe
+            ? 'max-w-[85%] ' + getOutgoingBubbleClasses() + ' rounded-md rounded-br-sm px-gutter-md py-gutter-sm shadow-sm flex flex-col gap-gutter-sm'
+            : 'max-w-[85%] bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface rounded-md rounded-bl-sm px-gutter-md py-gutter-sm flex flex-col gap-gutter-sm';
+          if (isMe && state.chatTheme === 'custom' && state.customBubbleColor) {
+            bubble.style.backgroundColor = state.customBubbleColor;
+          }
+
+          if (msg.replyTo) {
+            const quote = document.createElement('div');
+            quote.className = 'border-l-2 border-current/50 pl-gutter-sm py-0.5 opacity-85 text-label-sm font-body';
+            quote.innerHTML = '<div class="font-label text-label-md">' + escapeHtml(msg.replyTo.sender) + '</div><div class="truncate">' + escapeHtml(msg.replyTo.text) + '</div>';
+            bubble.appendChild(quote);
+          }
+
+          if (msg.attachment) {
+            if (msg.attachment.type === 'photo' || msg.attachment.type === 'video') {
+              if (typeof msg.attachment.viewsLeft === 'number') {
+                const expired = msg.attachment.viewsLeft <= 0;
+                const ephBtn = document.createElement('button');
+                ephBtn.type = 'button';
+                ephBtn.disabled = expired;
+                ephBtn.className = 'flex items-center gap-gutter-sm rounded-sm p-gutter-sm border border-current/25 ' + (expired ? 'opacity-60 cursor-not-allowed' : 'bg-light-surface-container-lowest/15 active:scale-95 transition-transform duration-state-change');
+                const mediaIcon = expired ? 'visibility_off' : (msg.attachment.type === 'video' ? 'play_circle' : 'looks_one');
+                const mediaLabel = expired
+                  ? 'Opened • Expired'
+                  : (msg.attachment.type === 'video' ? 'Video' : 'Photo') + ' • ' + msg.attachment.viewsLeft + (msg.attachment.viewsLeft === 1 ? ' view left' : ' views left');
+                ephBtn.innerHTML = '<span class="material-symbols-outlined text-title-lg">' + mediaIcon + '</span><span class="font-label text-label-md tabular-nums">' + mediaLabel + '</span>';
+                if (!expired) {
+                  ephBtn.addEventListener('click', function () {
+                    document.getElementById('ephemeral-sender').textContent = msg.sender;
+                    document.getElementById('ephemeral-views-badge').textContent = msg.attachment.viewsLeft + (msg.attachment.viewsLeft === 1 ? ' view remaining' : ' views remaining');
+                    document.getElementById('ephemeral-img').src = msg.attachment.src;
+                    document.getElementById('ephemeral-caption').textContent = msg.text || msg.attachment.label || '';
+                    document.getElementById('ephemeral-viewer-modal').classList.remove('hidden');
+                    msg.attachment.viewsLeft -= 1;
+                    saveState();
+                    renderChat(false);
+                  });
+                }
+                bubble.appendChild(ephBtn);
+              } else {
+                const img = document.createElement('img');
+                img.src = msg.attachment.src;
+                img.alt = msg.attachment.label || 'Attachment';
+                img.className = 'w-full h-36 object-cover rounded-sm';
+                bubble.appendChild(img);
+              }
+            } else {
+              const card = document.createElement('div');
+              card.className = 'flex items-center gap-gutter-sm bg-light-surface-container/30 rounded-sm p-gutter-sm';
+              const iconName = msg.attachment.type === 'location' ? 'location_on' : 'description';
+              card.innerHTML = '<span class="material-symbols-outlined text-title-lg">' + iconName + '</span><span class="font-label text-label-md">' + escapeHtml(msg.attachment.label) + '</span>';
+              bubble.appendChild(card);
+            }
+          }
+
+          if (msg.voice) {
+            const voiceRow = document.createElement('div');
+            voiceRow.className = 'flex items-center gap-gutter-sm min-w-[180px]';
+            const playBtn = document.createElement('button');
+            playBtn.type = 'button';
+            playBtn.setAttribute('aria-label', 'Play voice message');
+            playBtn.className = 'w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-primary flex items-center justify-center shrink-0';
+            playBtn.innerHTML = '<span class="material-symbols-outlined text-title-md">play_arrow</span>';
+
+            const wave = document.createElement('div');
+            wave.className = 'flex-1 h-2 rounded-full bg-current/25 overflow-hidden';
+            const fill = document.createElement('div');
+            fill.className = 'h-full w-0 bg-current transition-all duration-300';
+            wave.appendChild(fill);
+
+            const dur = document.createElement('span');
+            dur.className = 'font-label text-label-sm tabular-nums';
+            dur.textContent = msg.voice.duration;
+
+            playBtn.addEventListener('click', function () {
+              const icon = playBtn.querySelector('.material-symbols-outlined');
+              if (icon.textContent === 'play_arrow') {
+                icon.textContent = 'pause';
+                fill.style.width = '100%';
+                setTimeout(function () {
+                  icon.textContent = 'play_arrow';
+                  fill.style.width = '0%';
+                }, 2000);
+              } else {
+                icon.textContent = 'play_arrow';
+                fill.style.width = '0%';
+              }
+            });
+
+            voiceRow.appendChild(playBtn);
+            voiceRow.appendChild(wave);
+            voiceRow.appendChild(dur);
+            bubble.appendChild(voiceRow);
+          }
+
+          if (msg.text) {
+            const p = document.createElement('p');
+            p.className = 'font-body text-body-md text-pretty';
+            p.setAttribute('data-design-text-token', 'body-md');
+            p.textContent = msg.text;
+            bubble.appendChild(p);
+          }
+
+          // Reactions, Reply & Edit row
+          const reactRow = document.createElement('div');
+          reactRow.className = 'flex flex-wrap items-center gap-gutter-xs';
+          const reactions = msg.reactions || {};
+          Object.keys(reactions).forEach(function (emoji) {
+            const pill = document.createElement('button');
+            pill.type = 'button';
+            pill.className = 'inline-flex items-center gap-1 bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface px-gutter-sm py-0.5 rounded-full font-label text-label-sm tabular-nums active:scale-95 transition-transform duration-state-change';
+            pill.textContent = emoji + ' ' + reactions[emoji];
+            pill.addEventListener('click', function () {
+              msg.reactions[emoji] = (msg.reactions[emoji] || 0) + 1;
+              saveState();
+              renderChat(false);
+            });
+            reactRow.appendChild(pill);
+          });
+
+          const addReact = document.createElement('button');
+          addReact.type = 'button';
+          addReact.className = 'inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm';
+          addReact.textContent = '+';
+          addReact.setAttribute('aria-label', 'React to message');
+          addReact.addEventListener('click', function () {
+            msg.reactions = msg.reactions || {};
+            msg.reactions['❤️'] = (msg.reactions['❤️'] || 0) + 1;
+            saveState();
+            renderChat(false);
+          });
+          reactRow.appendChild(addReact);
+
+          const replyBtn = document.createElement('button');
+          replyBtn.type = 'button';
+          replyBtn.setAttribute('aria-label', 'Reply to message');
+          replyBtn.className = 'inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant';
+          replyBtn.innerHTML = '<span class="material-symbols-outlined text-label-md">reply</span>';
+          replyBtn.addEventListener('click', function () {
+            replyDraft = { sender: msg.sender, text: msg.text || (msg.voice ? 'Voice message' : 'Attachment') };
+            document.getElementById('reply-preview-sender').textContent = 'Replying to ' + replyDraft.sender;
+            document.getElementById('reply-preview-text').textContent = replyDraft.text;
+            document.getElementById('reply-preview-bar').classList.remove('hidden');
+            document.getElementById('chat-input').focus();
+          });
+          reactRow.appendChild(replyBtn);
+
+          if (isMe && msg.text) {
+            const editBtn = document.createElement('button');
+            editBtn.type = 'button';
+            editBtn.setAttribute('aria-label', 'Edit message');
+            editBtn.className = 'inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant';
+            editBtn.innerHTML = '<span class="material-symbols-outlined text-label-md">edit</span>';
+            editBtn.addEventListener('click', function () {
+              editingMessageId = msg.id;
+              document.getElementById('edit-msg-input').value = msg.text;
+              document.getElementById('edit-msg-modal').classList.remove('hidden');
+            });
+            reactRow.appendChild(editBtn);
+          }
+
+          wrapper.appendChild(meta);
+          wrapper.appendChild(bubble);
+          wrapper.appendChild(reactRow);
+          feed.appendChild(wrapper);
+        });
+
+        if (scrollToBottom && feed.lastElementChild) {
+          feed.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'end' });
+        }
+      }
+
+      document.getElementById('cancel-reply-btn').addEventListener('click', function () {
+        replyDraft = null;
+        document.getElementById('reply-preview-bar').classList.add('hidden');
+      });
+
+      document.getElementById('chat-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const input = document.getElementById('chat-input');
+        const text = input.value.trim();
+        if (!text) return;
+        input.value = '';
+        pushMessage({ text: text });
+      });
+
+      // Media Sharing Drawer & View Limit (All / 1x / 2x / 3x)
+      const attachTray = document.getElementById('attach-tray');
+      document.getElementById('toggle-attach-btn').addEventListener('click', function () {
+        attachTray.classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.view-limit-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedViewLimit = parseInt(btn.getAttribute('data-views'), 10) || 0;
+          document.querySelectorAll('.view-limit-btn').forEach(function (b) {
+            const active = parseInt(b.getAttribute('data-views'), 10) === selectedViewLimit;
+            b.className = active
+              ? 'view-limit-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+              : 'view-limit-btn px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm';
+          });
+        });
+      });
+
+      document.querySelectorAll('.attach-opt').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const kind = btn.getAttribute('data-attach');
+          attachTray.classList.add('hidden');
+          if (kind === 'voice') {
+            document.getElementById('start-voice-btn').click();
+          } else if (kind === 'live') {
+            document.getElementById('open-live-btn').click();
+          } else if (kind === 'camera') {
+            document.getElementById('camera-modal').classList.remove('hidden');
+          } else if (kind === 'photo') {
+            const att = { type: 'photo', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAMcrGrsv0HfZpEb0wMzdmHRxYyNjArcnw4fruwKKomcKIsQgPDRTriM4gXDBzfz-qZRBJM8-_WaguyhGrDXAQWiJ8uiZ_qME_-6DtJ6hWWMow4OQgafukwX67-3MsoaALJC0FdWCXfInAwgVRsHAxKJyfRl_Xp6-1zd6sbjJQKRmJQ3vxrz3INFJ-qbaPZoLLbmipZQRxxKXN8FjmUHs02SSaWTrw5slD5WHr7mGJndH1tmV78ZLuKK6vD_hzX5X0E828', label: 'Courtyard Sunset' };
+            if (selectedViewLimit > 0) att.viewsLeft = selectedViewLimit;
+            pushMessage({ text: 'Shared a farewell snapshot!', attachment: att });
+          } else if (kind === 'video') {
+            const att = { type: 'video', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAkK0rOCKjuDfvDC6jlfIBxOFJ2_c8gumBM90-nOul7tFAHHkRvRdvG4SZ3GK9Dz8FkHqRSiYzdeIqAH52H41De3uMKsDE70H1y2y1sVrdE5lA-8RSpRPjT3rLthgk0nXR5dIhYS73sqYBWgMWBWcVvlHROLw0egvZ2_IdiAD1hPbkkkbLAtXe_5O3DriqQnnu2mC7gxpqI3XIEz5QNNIAqjyHirvepyoSVPisvbEQNnXZEMv36Wo_oYU5VcAQ', label: 'Cake Cutting Reel' };
+            if (selectedViewLimit > 0) att.viewsLeft = selectedViewLimit;
+            pushMessage({ text: 'Farewell cake-cutting clip (0:42)', attachment: att });
+          } else if (kind === 'document') {
+            pushMessage({
+              text: '',
+              attachment: { type: 'document', label: 'Class10B_Farewell_Contacts.pdf • 1.4 MB' }
+            });
+          } else if (kind === 'location') {
+            pushMessage({
+              text: 'Meet us here right now!',
+              attachment: { type: 'location', label: 'School Central Courtyard • Live Pin' }
+            });
+          } else if (kind === 'poll') {
+            document.getElementById('poll-modal').classList.remove('hidden');
+          }
+        });
+      });
+
+      // Voice Recording
+      const chatForm = document.getElementById('chat-form');
+      const voiceBar = document.getElementById('voice-record-bar');
+      const voiceTimer = document.getElementById('voice-timer');
+
+      function stopVoiceUI() {
+        clearInterval(voiceInterval);
+        voiceBar.classList.add('hidden');
+        chatForm.classList.remove('hidden');
+      }
+
+      document.getElementById('start-voice-btn').addEventListener('click', function () {
+        attachTray.classList.add('hidden');
+        voiceSeconds = 0;
+        voiceTimer.textContent = 'Recording 0:00';
+        chatForm.classList.add('hidden');
+        voiceBar.classList.remove('hidden');
+        voiceInterval = setInterval(function () {
+          voiceSeconds += 1;
+          const m = Math.floor(voiceSeconds / 60);
+          const s = String(voiceSeconds % 60).padStart(2, '0');
+          voiceTimer.textContent = 'Recording ' + m + ':' + s;
+        }, 1000);
+      });
+
+      document.getElementById('cancel-voice-btn').addEventListener('click', stopVoiceUI);
+      document.getElementById('send-voice-btn').addEventListener('click', function () {
+        const secs = Math.max(1, voiceSeconds);
+        const durStr = '0:' + String(secs).padStart(2, '0');
+        stopVoiceUI();
+        pushMessage({ voice: { duration: durStr } });
+      });
+
+      // Camera Modal
+      const cameraModal = document.getElementById('camera-modal');
+      document.getElementById('open-camera-btn').addEventListener('click', function () {
+        attachTray.classList.add('hidden');
+        cameraModal.classList.remove('hidden');
+      });
+      document.getElementById('close-camera-btn').addEventListener('click', function () {
+        cameraModal.classList.add('hidden');
+      });
+      document.querySelectorAll('.snap-pick-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedSnapSrc = btn.getAttribute('data-snap');
+          document.getElementById('camera-preview-img').src = selectedSnapSrc;
+        });
+      });
+      document.getElementById('send-snap-btn').addEventListener('click', function () {
+        const cap = document.getElementById('camera-caption-input').value.trim();
+        document.getElementById('camera-caption-input').value = '';
+        cameraModal.classList.add('hidden');
+        const att = { type: 'photo', src: selectedSnapSrc, label: 'Camera Snap' };
+        if (selectedViewLimit > 0) att.viewsLeft = selectedViewLimit;
+        pushMessage({
+          text: cap || 'Live camera snap!',
+          attachment: att
+        });
+      });
+
+      // Edit Message Modal
+      const editMsgModal = document.getElementById('edit-msg-modal');
+      document.getElementById('close-edit-msg-btn').addEventListener('click', function () {
+        editMsgModal.classList.add('hidden');
+      });
+      function saveEditedMessage() {
+        const newText = document.getElementById('edit-msg-input').value.trim();
+        if (newText && editingMessageId) {
+          const target = state.messages.find(function (m) { return m.id === editingMessageId; });
+          if (target) {
+            target.text = newText;
+            target.edited = true;
+            saveState();
+            renderChat(false);
+          }
+        }
+        editingMessageId = null;
+        editMsgModal.classList.add('hidden');
+      }
+      document.getElementById('save-edit-msg-btn').addEventListener('click', saveEditedMessage);
+      document.getElementById('edit-msg-input').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') saveEditedMessage();
+      });
+
+      // Ephemeral Media Viewer Modal
+      document.getElementById('close-ephemeral-btn').addEventListener('click', function () {
+        document.getElementById('ephemeral-viewer-modal').classList.add('hidden');
+      });
+
+      // Theme Modal
+      const themeModal = document.getElementById('theme-modal');
+      document.getElementById('open-theme-btn').addEventListener('click', function () {
+        themeModal.classList.remove('hidden');
+      });
+      document.getElementById('close-theme-btn').addEventListener('click', function () {
+        themeModal.classList.add('hidden');
+      });
+      document.querySelectorAll('.theme-preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.chatTheme = btn.getAttribute('data-theme-preset');
+          saveState();
+          applyThemeAndWallpaper();
+          renderChat(false);
+          themeModal.classList.add('hidden');
+        });
+      });
+      document.querySelectorAll('.wp-preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.chatWallpaper = btn.getAttribute('data-wp-preset');
+          saveState();
+          applyThemeAndWallpaper();
+          themeModal.classList.add('hidden');
+        });
+      });
+
+      // Live Modal
+      const liveModal = document.getElementById('live-modal');
+      const joinLeaveBtn = document.getElementById('join-leave-live-btn');
+      document.getElementById('open-live-btn').addEventListener('click', function () {
+        joinLeaveBtn.querySelector('span').textContent = state.liveActive ? 'Leave Live Room' : 'Join Live & Notify Chat';
+        liveModal.classList.remove('hidden');
+      });
+      document.getElementById('close-live-btn').addEventListener('click', function () {
+        liveModal.classList.add('hidden');
+      });
+      document.getElementById('toggle-live-mic-btn').addEventListener('click', function (e) {
+        liveMicOn = !liveMicOn;
+        e.currentTarget.querySelector('span:last-child').textContent = liveMicOn ? 'Mic On' : 'Mic Muted';
+      });
+      document.getElementById('toggle-live-cam-btn').addEventListener('click', function (e) {
+        liveCamOn = !liveCamOn;
+        e.currentTarget.querySelector('span:last-child').textContent = liveCamOn ? 'Cam On' : 'Cam Off';
+      });
+      joinLeaveBtn.addEventListener('click', function () {
+        state.liveActive = !state.liveActive;
+        saveState();
+        syncTitles();
+        liveModal.classList.add('hidden');
+        pushMessage({
+          system: true,
+          text: state.currentUser + (state.liveActive ? ' started a Live Squad Hangout' : ' left the Live Squad Hangout')
+        });
+      });
+
+      // Render Memories
+      function renderMemories() {
+        const grid = document.getElementById('memories-grid');
+        grid.innerHTML = '';
+        state.memories.forEach(function (mem) {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-md';
+
+          const badge = mem.type === 'video'
+            ? '<span class="inline-flex items-center gap-1 bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-0.5 rounded-full font-label text-label-sm"><span class="material-symbols-outlined text-label-md">play_circle</span>Video</span>'
+            : '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">' + escapeHtml(mem.date) + '</span>';
+
+          card.innerHTML =
+            '<header class="flex items-center justify-between gap-gutter-sm">' +
+              '<h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">' + escapeHtml(mem.title) + '</h3>' +
+              badge +
+            '</header>' +
+            '<img src="' + escapeHtml(mem.src) + '" alt="' + escapeHtml(mem.title) + '" class="w-full h-44 object-cover rounded-md" />' +
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">' + escapeHtml(mem.caption) + ' — <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">' + escapeHtml(mem.author) + '</span></p>' +
+              '<button type="button" class="like-mem-btn inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded-full ' + (mem.liked ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-surface-variant') + ' font-label text-label-sm tabular-nums shrink-0">' +
+                '<span class="material-symbols-outlined text-label-md">favorite</span>' + mem.likes +
+              '</button>' +
+            '</div>';
+
+          card.querySelector('.like-mem-btn').addEventListener('click', function () {
+            mem.liked = !mem.liked;
+            mem.likes += mem.liked ? 1 : -1;
+            saveState();
+            renderMemories();
+          });
+
+          grid.appendChild(card);
+        });
+      }
+
+      // Render Polls & Links
+      function renderPolls() {
+        const list = document.getElementById('polls-list');
+        list.innerHTML = '';
+        state.polls.forEach(function (poll) {
+          const totalVotes = poll.options.reduce(function (sum, o) { return sum + o.votes; }, 0) || 1;
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'w-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md';
+
+          const header = document.createElement('header');
+          header.className = 'flex items-center justify-between gap-gutter-sm';
+          header.innerHTML = '<h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">' + escapeHtml(poll.question) + '</h3>' +
+            '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">' + totalVotes + ' votes</span>';
+          card.appendChild(header);
+
+          const optsDiv = document.createElement('div');
+          optsDiv.className = 'flex flex-col gap-gutter-sm';
+          poll.options.forEach(function (opt) {
+            const pct = Math.round((opt.votes / totalVotes) * 100);
+            const selected = poll.userVote === opt.id;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'w-full text-left relative overflow-hidden rounded-DEFAULT border p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change ' +
+              (selected ? 'border-light-secondary bg-light-secondary-container text-light-on-secondary-container' : 'border-light-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface');
+            btn.innerHTML = '<span class="font-label text-label-lg relative z-10" data-design-text-token="label-lg">' + escapeHtml(opt.label) + '</span>' +
+              '<span class="font-label text-label-sm tabular-nums relative z-10" data-design-text-token="label-sm">' + pct + '%</span>';
+            btn.addEventListener('click', function () {
+              if (poll.userVote) {
+                const prev = poll.options.find(function (o) { return o.id === poll.userVote; });
+                if (prev && prev.votes > 0) prev.votes -= 1;
+              }
+              opt.votes += 1;
+              poll.userVote = opt.id;
+              saveState();
+              renderPolls();
+            });
+            optsDiv.appendChild(btn);
+          });
+          card.appendChild(optsDiv);
+          list.appendChild(card);
+        });
+
+        const linksList = document.getElementById('links-list');
+        linksList.innerHTML = '';
+        state.links.forEach(function (lnk) {
+          const a = document.createElement('a');
+          a.href = lnk.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.setAttribute('data-component-id', 'card-interactive');
+          a.setAttribute('data-component-type', 'card');
+          a.setAttribute('data-component-variant', 'interactive');
+          a.className = 'w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low active:scale-95 transition-transform duration-state-change';
+          a.innerHTML =
+            '<div class="flex flex-col gap-gutter-xs min-w-0">' +
+              '<h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="title-md">' + escapeHtml(lnk.title) + '</h3>' +
+              '<span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary truncate" data-design-text-token="label-sm">' + escapeHtml(lnk.domain) + '</span>' +
+            '</div>' +
+            '<span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true">open_in_new</span>';
+          linksList.appendChild(a);
+        });
+      }
+
+      // Rename Modal
+      const renameModal = document.getElementById('rename-modal');
+      document.getElementById('open-rename-btn').addEventListener('click', function () {
+        document.getElementById('rename-input').value = state.siteName;
+        renameModal.classList.remove('hidden');
+      });
+      document.getElementById('close-rename-btn').addEventListener('click', function () {
+        renameModal.classList.add('hidden');
+      });
+      function saveRename() {
+        const val = document.getElementById('rename-input').value.trim();
+        if (val) {
+          state.siteName = val;
+          saveState();
+          syncTitles();
+        }
+        renameModal.classList.add('hidden');
+      }
+      document.getElementById('save-rename-btn').addEventListener('click', saveRename);
+      document.getElementById('rename-input').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') saveRename();
+      });
+
+      // Memory Modal
+      const memoryModal = document.getElementById('memory-modal');
+      document.getElementById('open-memory-modal-btn').addEventListener('click', function () {
+        memoryModal.classList.remove('hidden');
+      });
+      document.getElementById('close-memory-btn').addEventListener('click', function () {
+        memoryModal.classList.add('hidden');
+      });
+      document.querySelectorAll('.mem-type-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedMemoryType = btn.getAttribute('data-mem-type');
+          document.querySelectorAll('.mem-type-btn').forEach(function (b) {
+            b.className = 'mem-type-btn py-gutter-sm rounded-DEFAULT bg-light-surface-container text-light-on-surface font-label text-label-lg';
+          });
+          btn.className = 'mem-type-btn py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg';
+        });
+      });
+      document.getElementById('save-memory-btn').addEventListener('click', function () {
+        const title = document.getElementById('memory-title-input').value.trim();
+        const caption = document.getElementById('memory-caption-input').value.trim();
+        if (title) {
+          state.memories.unshift({
+            id: 'mem' + Date.now(),
+            title: title,
+            caption: caption || 'Dropped right after farewell!',
+            author: state.currentUser,
+            date: 'Today',
+            type: selectedMemoryType,
+            src: selectedMemoryType === 'video' ? 'https://lh3.googleusercontent.com/aida/ALJJyrAkK0rOCKjuDfvDC6jlfIBxOFJ2_c8gumBM90-nOul7tFAHHkRvRdvG4SZ3GK9Dz8FkHqRSiYzdeIqAH52H41De3uMKsDE70H1y2y1sVrdE5lA-8RSpRPjT3rLthgk0nXR5dIhYS73sqYBWgMWBWcVvlHROLw0egvZ2_IdiAD1hPbkkkbLAtXe_5O3DriqQnnu2mC7gxpqI3XIEz5QNNIAqjyHirvepyoSVPisvbEQNnXZEMv36Wo_oYU5VcAQ' : 'https://lh3.googleusercontent.com/aida/ALJJyrAMcrGrsv0HfZpEb0wMzdmHRxYyNjArcnw4fruwKKomcKIsQgPDRTriM4gXDBzfz-qZRBJM8-_WaguyhGrDXAQWiJ8uiZ_qME_-6DtJ6hWWMow4OQgafukwX67-3MsoaALJC0FdWCXfInAwgVRsHAxKJyfRl_Xp6-1zd6sbjJQKRmJQ3vxrz3INFJ-qbaPZoLLbmipZQRxxKXN8FjmUHs02SSaWTrw5slD5WHr7mGJndH1tmV78ZLuKK6vD_hzX5X0E828',
+            likes: 1,
+            liked: true
+          });
+          document.getElementById('memory-title-input').value = '';
+          document.getElementById('memory-caption-input').value = '';
+          saveState();
+          renderMemories();
+        }
+        memoryModal.classList.add('hidden');
+      });
+
+      // Poll Modal
+      const pollModal = document.getElementById('poll-modal');
+      document.getElementById('open-poll-modal-btn').addEventListener('click', function () {
+        pollModal.classList.remove('hidden');
+      });
+      document.getElementById('close-poll-btn').addEventListener('click', function () {
+        pollModal.classList.add('hidden');
+      });
+      document.getElementById('save-poll-btn').addEventListener('click', function () {
+        const q = document.getElementById('poll-question-input').value.trim();
+        const o1 = document.getElementById('poll-opt1-input').value.trim();
+        const o2 = document.getElementById('poll-opt2-input').value.trim();
+        if (q && o1 && o2) {
+          state.polls.unshift({
+            id: 'p' + Date.now(),
+            question: q,
+            options: [
+              { id: 'opt1', label: o1, votes: 1 },
+              { id: 'opt2', label: o2, votes: 0 }
+            ],
+            userVote: 'opt1'
+          });
+          document.getElementById('poll-question-input').value = '';
+          document.getElementById('poll-opt1-input').value = '';
+          document.getElementById('poll-opt2-input').value = '';
+          saveState();
+          renderPolls();
+        }
+        pollModal.classList.add('hidden');
+      });
+
+      // Link Modal
+      const linkModal = document.getElementById('link-modal');
+      document.getElementById('open-link-modal-btn').addEventListener('click', function () {
+        linkModal.classList.remove('hidden');
+      });
+      document.getElementById('close-link-btn').addEventListener('click', function () {
+        linkModal.classList.add('hidden');
+      });
+      document.getElementById('save-link-btn').addEventListener('click', function () {
+        const title = document.getElementById('link-title-input').value.trim();
+        const url = document.getElementById('link-url-input').value.trim();
+        if (title && url) {
+          let domain = url.replace(/^https?:\/\//, '').split('/')[0];
+          state.links.unshift({
+            id: 'l' + Date.now(),
+            title: title,
+            domain: domain || 'link',
+            url: url
+          });
+          document.getElementById('link-title-input').value = '';
+          document.getElementById('link-url-input').value = '';
+          saveState();
+          renderPolls();
+        }
+        linkModal.classList.add('hidden');
+      });
+
+      // Init
+      applyThemeAndWallpaper();
+      syncTitles();
+      renderChat(false);
+      renderMemories();
+      renderPolls();
+      switchTab(state.activeTab || 'chat');
+      playIntro();
+    })();
+  </script>
+
+
+</body></html>
